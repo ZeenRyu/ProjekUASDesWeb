@@ -46,13 +46,11 @@ ul {
   list-style: none;
 }
 
-/* Isi utama halaman mengisi ruang kosong di antara kepala dan menu bawah */
 main {
   flex: 1;
   padding: 26px 23px;
 }
 
-/* Disembunyikan dari tampilan, tetapi tetap terbaca oleh screen reader */
 .SembunyiVisual {
   position: absolute;
   width: 1px;
@@ -94,7 +92,6 @@ h3 {
   border-radius: 17px;
 }
 
-/* Baris dengan teks di kiri dan elemen lain di kanan */
 .BarisJudul {
   display: flex;
   justify-content: space-between;
@@ -127,7 +124,6 @@ h3 {
   font-weight: 600;
 }
 
-/* Tombol besar berwarna (dipakai di halaman login) */
 .Tombol {
   display: flex;
   justify-content: center;
@@ -151,7 +147,6 @@ h3 {
   background: var(--Ijo);
 }
 
-/* Tombol putih dengan garis tepi (Pesan Lagi, Edit Profil, Keluar) */
 .TombolGaris {
   display: flex;
   justify-content: center;
@@ -172,7 +167,6 @@ h3 {
   color: var(--Merah);
 }
 
-/* Label kecil berwarna, misalnya "Selesai" */
 .LabelStatus {
   padding: 3px 9px;
   background: var(--IjoMuda);
@@ -186,9 +180,6 @@ h3 {
   background: var(--Pink);
   color: var(--Merah);
 }
-
-
-/* heading dibawah */
 
 .KepalaHalaman {
   display: flex;
@@ -222,7 +213,6 @@ h3 {
   text-transform: uppercase;
 }
 
-/* Menu bawah biar diem pas digeser*/
 .MenuBawah {
   position: sticky;
   bottom: 0;
@@ -251,8 +241,6 @@ h3 {
 }
 
 
-/* login */
-
 .HalamanLogin {
   background: var(--Putih);
 }
@@ -280,7 +268,6 @@ h3 {
   font-weight: 600;
 }
 
-/* Kotak isian: input di kiri, ikon di kanan */
 .KotakIsian {
   display: flex;
   align-items: center;
@@ -323,9 +310,6 @@ h3 {
   accent-color: var(--Oren);
 }
 
-
-/* ---------- 6. Halaman beranda ---------- */
-
 .KartuStan {
   margin-bottom: 20px;
 }
@@ -364,23 +348,81 @@ h3 {
 
 
 /* ---------- Halaman pesanan ---------- */
-.Layar, .Layar form { display: flex; flex-direction: column; gap: 12px; }
-.Layar { margin-bottom: 40px; }
-.Layar .Kartu { margin-top: 0; }
-.Isi { display: flex; flex-direction: column; gap: 10px; padding: 15px; }
-.Tengah { align-items: center; text-align: center; }
-.TeksAbu { color: var(--TeksAbu); }
-.Menu { display: flex; align-items: center; gap: 12px; }
-.Menu img { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; }
-.Jadwal { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.Jadwal label { padding: 10px; background: var(--Putih); border: 1px solid var(--Garis); border-radius: 10px; font-size: 12px; }
-.Jadwal label:has(:checked) { background: var(--OrenMuda); border-color: var(--Oren); }
-textarea { width: 100%; padding: 12px; border: 1px solid var(--Garis); border-radius: 12px; font: inherit; }
-.Aksi { display: block; width: 100%; padding: 14px; background: var(--Oren); color: var(--Putih); border: 0; border-radius: 12px; font: 700 14px "Inter", sans-serif; text-align: center; cursor: pointer; }
-.QR { width: 160px; }
-.Antrean { padding: 20px; background: var(--OrenMuda); border-radius: 17px; color: var(--OrenTua); text-align: center; }
-.Antrean strong { font-size: 48px; }
-/*  akun */
+.Layar, .Layar form { 
+  display: flex; flex-direction: column; gap: 12px; 
+}
+.Layar { 
+  margin-bottom: 40px; 
+}
+.Layar .Kartu { 
+  margin-top: 0; 
+}
+.Isi { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+  padding: 15px; 
+     }
+.Tengah { 
+  align-items: center; 
+  text-align: center; 
+        }
+.TeksAbu { 
+  color: var(--TeksAbu); 
+}
+.Menu { 
+  display: flex; 
+  align-items: center; 
+  gap: 12px; 
+}
+.Menu img { 
+  width: 64px; 
+  height: 64px; 
+  object-fit: cover; 
+  border-radius: 10px; 
+}
+.Jadwal { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 8px; 
+}
+.Jadwal label { 
+  padding: 10px; 
+  background: var(--Putih); 
+  border: 1px solid var(--Garis); 
+  border-radius: 10px; 
+  font-size: 12px; 
+}
+.Jadwal label:has(:checked) { 
+  background: var(--OrenMuda); 
+  border-color: var(--Oren); 
+}
+textarea { 
+  width: 100%; 
+  padding: 12px; 
+  border: 1px solid var(--Garis); 
+  border-radius: 12px; font: inherit; 
+}
+.Aksi { display: block; 
+        width: 100%; padding: 14px; 
+        background: var(--Oren); 
+        color: var(--Putih); 
+        border: 0; border-radius: 12px; 
+        font: 700 14px "Inter", sans-serif; 
+        text-align: center; cursor: pointer; 
+      }
+.QR { 
+  width: 160px; 
+    }
+.Antrean { 
+  padding: 20px; 
+  background: var(--OrenMuda); 
+  border-radius: 17px; 
+  color: var(--OrenTua); 
+  text-align: center; }
+.Antrean strong { 
+  font-size: 48px; 
+}
 
 .TautanKembali {
   display: inline-block;
@@ -482,9 +524,6 @@ textarea { width: 100%; padding: 12px; border: 1px solid var(--Garis); border-ra
   font-size: 22px;
   line-height: 1;
 }
-
-
-/*  Ikon */
 
 .Ikon {
   display: inline-block;
