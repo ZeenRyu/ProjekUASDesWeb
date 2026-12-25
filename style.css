@@ -363,95 +363,23 @@ h3 {
 }
 
 
-/* ---------- 7. Halaman riwayat ---------- */
-
-/* Tiga tombol filter sama lebar */
-.Filter {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  border: 0;
-}
-
-.FilterPilihan {
-  padding: 7px;
-  background: var(--Putih);
-  border: 1px solid var(--Garis);
-  border-radius: 9px;
-  color: var(--TeksAbu);
-  text-align: center;
-  cursor: pointer;
-}
-
-/* Filter yang sedang dipilih berwarna oranye */
-.FilterPilihan:has(input:checked) {
-  background: var(--Oren);
-  border-color: var(--Oren);
-  color: var(--Putih);
-}
-
-/* Garis fokus saat dipilih dengan keyboard */
-.FilterPilihan:has(input:focus-visible) {
-  outline: 2px solid var(--Teks);
-}
-
-/* Sembunyikan pesanan sesuai filter yang dipilih */
-main:has(#FilterSelesai:checked) [data-status="dibatalkan"],
-main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
-  display: none;
-}
-
-.Tanggal {
-  margin: 26px 0 8px;
-  color: var(--TeksAbu);
-  font-size: 12px;
-}
-
-.KartuPesanan {
-  margin-top: 0;
-  padding: 15px;
-  font-size: 12px;
-}
-
-.PesananAtas {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  color: var(--TeksAbu);
-}
-
-.PesananIsi {
-  display: flex;
-  gap: 12px;
-  margin: 8px 0 12px;
-}
-
-.PesananIsi img {
-  width: 62px;
-  height: 66px;
-  border-radius: 10px;
-  object-fit: cover;
-}
-
-.PesananIsi p {
-  color: var(--TeksAbu);
-}
-
-.PesananIsi .Harga {
-  color: var(--Teks);
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.WaktuAmbil {
-  color: var(--TeksAbu);
-}
-
-.AlasanBatal {
-  color: var(--Merah);
-}
-
-
+/* ---------- Halaman pesanan ---------- */
+.Layar, .Layar form { display: flex; flex-direction: column; gap: 12px; }
+.Layar { margin-bottom: 40px; }
+.Layar .Kartu { margin-top: 0; }
+.Isi { display: flex; flex-direction: column; gap: 10px; padding: 15px; }
+.Tengah { align-items: center; text-align: center; }
+.TeksAbu { color: var(--TeksAbu); }
+.Menu { display: flex; align-items: center; gap: 12px; }
+.Menu img { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; }
+.Jadwal { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.Jadwal label { padding: 10px; background: var(--Putih); border: 1px solid var(--Garis); border-radius: 10px; font-size: 12px; }
+.Jadwal label:has(:checked) { background: var(--OrenMuda); border-color: var(--Oren); }
+textarea { width: 100%; padding: 12px; border: 1px solid var(--Garis); border-radius: 12px; font: inherit; }
+.Aksi { display: block; width: 100%; padding: 14px; background: var(--Oren); color: var(--Putih); border: 0; border-radius: 12px; font: 700 14px "Inter", sans-serif; text-align: center; cursor: pointer; }
+.QR { width: 160px; }
+.Antrean { padding: 20px; background: var(--OrenMuda); border-radius: 17px; color: var(--OrenTua); text-align: center; }
+.Antrean strong { font-size: 48px; }
 /*  akun */
 
 .TautanKembali {
