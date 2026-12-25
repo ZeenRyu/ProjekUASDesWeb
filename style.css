@@ -1,0 +1,659 @@
+/* =====================================================
+   MakanIn - Kantin Blok M UNJ
+   Daftar isi:
+   1. Warna & pengaturan dasar
+   2. Tampilan umum (judul, teks, kartu)
+   3. Komponen (tombol, label, tautan)
+   4. Bagian halaman (kepala & menu bawah)
+   5. Halaman login
+   6. Halaman beranda
+   7. Halaman riwayat
+   8. Halaman akun & pengaturan
+   9. Ikon
+   ===================================================== */
+
+
+/* ---------- 1. Warna & pengaturan dasar ---------- */
+
+:root {
+  --Oren: #e86a24;
+  --OrenTua: #b4480f;
+  --OrenMuda: #fef0e4;
+  --Ijo: #087f68;
+  --IjoMuda: #e4f4ef;
+  --Merah: #c9372c;
+  --MerahMuda: #fdecea;
+  --Teks: #17222d;
+  --TeksAbu: #66717d;
+  --Garis: #e6e9ec;
+  --Latar: #f8f9fa;
+  --Putih: #ffffff;
+}
+
+/* Hapus jarak bawaan browser supaya ukuran lebih mudah diatur */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Latar hitam di luar "layar HP" */
+html {
+  background: #000;
+}
+
+/* body dibuat selebar layar HP (maksimal 390px) dan di tengah */
+body {
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--Latar);
+  color: var(--Teks);
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Isi utama halaman mengisi ruang kosong di antara kepala dan menu bawah */
+main {
+  flex: 1;
+  padding: 26px 23px;
+}
+
+/* Disembunyikan dari tampilan, tetapi tetap terbaca oleh screen reader */
+.SembunyiVisual {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+
+/* ---------- 2. Tampilan umum ---------- */
+
+h1 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: 16px;
+}
+
+h3 {
+  font-size: 14px;
+}
+
+.Deskripsi {
+  margin-bottom: 22px;
+  color: var(--TeksAbu);
+}
+
+.JudulBagian {
+  margin-top: 22px;
+}
+
+.Kartu {
+  margin-top: 12px;
+  overflow: hidden;
+  background: var(--Putih);
+  border: 1px solid var(--Garis);
+  border-radius: 17px;
+}
+
+/* Baris dengan teks di kiri dan elemen lain di kanan */
+.BarisJudul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.CatatanBawah {
+  margin-top: 22px;
+  text-align: center;
+  color: var(--TeksAbu);
+  font-size: 12px;
+}
+
+.CatatanKecil {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 11px;
+}
+
+
+/* ---------- 3. Komponen ---------- */
+
+.Tautan {
+  color: var(--Oren);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Tombol besar berwarna (dipakai di halaman login) */
+.Tombol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 49px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--Putih);
+  font: 700 14px "Inter", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.TombolOren {
+  background: var(--Oren);
+}
+
+.TombolIjo {
+  background: var(--Ijo);
+}
+
+/* Tombol putih dengan garis tepi (Pesan Lagi, Edit Profil, Keluar) */
+.TombolGaris {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  height: 49px;
+  margin-top: 12px;
+  background: var(--Putih);
+  border: 1px solid var(--Garis);
+  border-radius: 12px;
+  color: var(--Oren);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.TombolMerah {
+  margin-top: 28px;
+  color: var(--Merah);
+}
+
+/* Label kecil berwarna, misalnya "Selesai" */
+.LabelStatus {
+  padding: 3px 9px;
+  background: var(--IjoMuda);
+  border-radius: 6px;
+  color: var(--Ijo);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.LabelBatal {
+  background: var(--MerahMuda);
+  color: var(--Merah);
+}
+
+
+/* ---------- 4. Kepala halaman & menu bawah ---------- */
+
+.KepalaHalaman {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 23px;
+  background: var(--Putih);
+}
+
+.Merek {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.Logo {
+  width: 29px;
+  height: 29px;
+  border-radius: 8px;
+}
+
+.LabelPeran {
+  padding: 3px 9px;
+  background: var(--OrenMuda);
+  border-radius: 6px;
+  color: var(--OrenTua);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Menu bawah menempel di dasar layar, terdiri dari 4 kolom sama lebar */
+.MenuBawah {
+  position: sticky;
+  bottom: 0;
+  background: var(--Putih);
+  border-top: 1px solid var(--Garis);
+  padding: 10px 8px 18px;
+}
+
+.MenuBawah ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.MenuBawah a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  color: var(--TeksAbu);
+  font-size: 11px;
+}
+
+/* Menu yang sedang dibuka diberi warna oranye */
+.MenuBawah a[aria-current="page"] {
+  color: var(--Oren);
+  font-weight: 700;
+}
+
+
+/* ---------- 5. Halaman login ---------- */
+
+.HalamanLogin {
+  background: var(--Putih);
+}
+
+.BannerLogin img {
+  display: block;
+  width: 100%;
+}
+
+.Sapaan {
+  color: var(--Oren);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.GrupIsian {
+  margin-bottom: 18px;
+}
+
+.GrupIsian label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Kotak isian: input di kiri, ikon di kanan */
+.KotakIsian {
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  border: 1px solid var(--Garis);
+  border-radius: 12px;
+  color: var(--TeksAbu);
+}
+
+.KotakIsian:focus-within {
+  border-color: var(--Oren);
+}
+
+.KotakIsian input {
+  flex: 1;
+  min-width: 0;
+  height: 47px;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  color: var(--Teks);
+}
+
+.BarisOpsi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.IngatSaya {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--TeksAbu);
+}
+
+.IngatSaya input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--Oren);
+}
+
+
+/* ---------- 6. Halaman beranda ---------- */
+
+.KartuStan {
+  margin-bottom: 20px;
+}
+
+.KartuStan img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 441 / 186;
+  object-fit: cover;
+}
+
+.StanIsi {
+  padding: 16px 15px;
+}
+
+.Rating,
+.TombolPanah {
+  color: var(--Oren);
+  font-weight: 700;
+}
+
+.StanInfo {
+  color: var(--TeksAbu);
+}
+
+.StanLokasi {
+  color: var(--TeksAbu);
+  font-size: 12px;
+}
+
+.StanLokasi .Ikon {
+  width: 13px;
+  height: 13px;
+  margin-right: 5px;
+  vertical-align: -2px;
+}
+
+
+/* ---------- 7. Halaman riwayat ---------- */
+
+/* Tiga tombol filter sama lebar */
+.Filter {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  border: 0;
+}
+
+.FilterPilihan {
+  padding: 7px;
+  background: var(--Putih);
+  border: 1px solid var(--Garis);
+  border-radius: 9px;
+  color: var(--TeksAbu);
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Filter yang sedang dipilih berwarna oranye */
+.FilterPilihan:has(input:checked) {
+  background: var(--Oren);
+  border-color: var(--Oren);
+  color: var(--Putih);
+}
+
+/* Garis fokus saat dipilih dengan keyboard */
+.FilterPilihan:has(input:focus-visible) {
+  outline: 2px solid var(--Teks);
+}
+
+/* Sembunyikan pesanan sesuai filter yang dipilih */
+main:has(#FilterSelesai:checked) [data-status="dibatalkan"],
+main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
+  display: none;
+}
+
+.Tanggal {
+  margin: 26px 0 8px;
+  color: var(--TeksAbu);
+  font-size: 12px;
+}
+
+.KartuPesanan {
+  margin-top: 0;
+  padding: 15px;
+  font-size: 12px;
+}
+
+.PesananAtas {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  color: var(--TeksAbu);
+}
+
+.PesananIsi {
+  display: flex;
+  gap: 12px;
+  margin: 8px 0 12px;
+}
+
+.PesananIsi img {
+  width: 62px;
+  height: 66px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.PesananIsi p {
+  color: var(--TeksAbu);
+}
+
+.PesananIsi .Harga {
+  color: var(--Teks);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.WaktuAmbil {
+  color: var(--TeksAbu);
+}
+
+.AlasanBatal {
+  color: var(--Merah);
+}
+
+
+/* ---------- 8. Halaman akun & pengaturan ---------- */
+
+.TautanKembali {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+/* Bagian atas kartu: avatar + nama */
+.Profil {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  background: var(--OrenMuda);
+}
+
+.Avatar {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  background: var(--Putih);
+  border-radius: 50%;
+  color: var(--Oren);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.Profil p {
+  color: var(--OrenTua);
+}
+
+/* Email & nomor HP di halaman akun */
+.Kontak {
+  padding: 14px 15px 0;
+  font-size: 12px;
+}
+
+.KontakBaris {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.KontakBaris .Ikon {
+  width: 14px;
+  height: 14px;
+  color: var(--TeksAbu);
+}
+
+.KontakBaris dt {
+  width: 56px;
+  color: var(--TeksAbu);
+}
+
+.KontakTombol {
+  height: 40px;
+  margin: 6px 15px 15px;
+  font-size: 13px;
+}
+
+/* Daftar menu: setiap baris dipisah garis tipis */
+.DaftarMenu li + li {
+  border-top: 1px solid var(--Garis);
+}
+
+.BarisMenu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+}
+
+.BarisTeks {
+  flex: 1;
+}
+
+.BarisTeks p {
+  color: var(--TeksAbu);
+  font-size: 11px;
+}
+
+/* Kotak oranye muda tempat ikon menu */
+.KotakIkon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 33px;
+  height: 33px;
+  background: var(--OrenMuda);
+  border-radius: 9px;
+  color: var(--Oren);
+}
+
+.KotakIkon .Ikon {
+  width: 19px;
+  height: 19px;
+}
+
+.Panah {
+  color: var(--TeksAbu);
+  font-size: 22px;
+  line-height: 1;
+}
+
+
+/* ---------- 9. Ikon ----------
+   Semua ikon memakai gambar SVG sebagai "cetakan" (mask),
+   sehingga warnanya mengikuti properti color pada elemen induk.
+   Cara pakai di HTML: <span class="Ikon IkonRumah"></span> */
+
+.Ikon {
+  display: inline-block;
+  flex: none;
+  width: 19px;
+  height: 19px;
+  background-color: currentColor;
+  -webkit-mask: var(--Gambar) center / contain no-repeat;
+  mask: var(--Gambar) center / contain no-repeat;
+}
+
+.IkonUser {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 12a4 4 0 100-8 4 4 0 000 8zM5 21c0-8 14-8 14 0'/%3E%3C/svg%3E");
+}
+.IkonMata {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12s3-6 9-6 9 6 9 6-3 6-9 6-9-6-9-6zM4 4l16 16'/%3E%3C/svg%3E");
+}
+.IkonTas {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 5h16v15H4zM8 9c0 5 8 5 8 0'/%3E%3C/svg%3E");
+}
+.IkonToko {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10v10h16V10M3 9l2-5h14l2 5H3zM10 20v-5h4v5'/%3E%3C/svg%3E");
+}
+.IkonPerisai {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l8 3c0 8-3 12-8 15-5-3-8-7-8-15zM9 12l2 2 4-4'/%3E%3C/svg%3E");
+}
+.IkonRumah {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10l8-7 8 7v11h-6v-6h-4v6H4z'/%3E%3C/svg%3E");
+}
+.IkonStruk {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'/%3E%3C/svg%3E");
+}
+.IkonJam {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12a8 8 0 108-8c-4 0-7 3-8 6V5m0 5h5M12 8v5l3 2'/%3E%3C/svg%3E");
+}
+.IkonPin {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12zM12 11a2 2 0 100-4 2 2 0 000 4z'/%3E%3C/svg%3E");
+}
+.IkonUlang {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12a8 8 0 108-8c-3 0-6 2-7 4M5 3v5h5'/%3E%3C/svg%3E");
+}
+.IkonSurat {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h18v14H3zM3 6l9 7 9-7'/%3E%3C/svg%3E");
+}
+.IkonTelepon {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h4l2 5-3 2c2 3 3 4 6 6l2-3 5 2v4c-8 3-19-8-16-16z'/%3E%3C/svg%3E");
+}
+.IkonKunci {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 11h14v10H5zM8 11V7a4 4 0 018 0v4'/%3E%3C/svg%3E");
+}
+.IkonPerangkat {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 3h10v18H7zM11 18h2'/%3E%3C/svg%3E");
+}
+.IkonPensil {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-4L16 5l3 3L8 19zM14 7l3 3'/%3E%3C/svg%3E");
+}
+.IkonRoda {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 9a3 3 0 100 6 3 3 0 000-6zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2M12 5a7 7 0 100 14 7 7 0 000-14z'/%3E%3C/svg%3E");
+}
+.IkonLonceng {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 17V10a6 6 0 0112 0v7l2 1H4zM10 21h4'/%3E%3C/svg%3E");
+}
+.IkonBantuan {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 100 18 9 9 0 000-18zM9.5 9a2.5 2.5 0 115 0c0 2-2.5 2-2.5 4M12 17v.1'/%3E%3C/svg%3E");
+}
+.IkonBahasa {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5h10M8 3v2M11 5c-1 5-4 8-8 10M5 8c1 3 4 6 7 7M12 21l5-11 5 11M14 17h6'/%3E%3C/svg%3E");
+}
+.IkonKeluar {
+  --Gambar: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 4H4v16h6M9 12h12M17 8l4 4-4 4'/%3E%3C/svg%3E");
+}
