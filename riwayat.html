@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riwayat Pesanan | MakanIn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="KepalaHalaman">
+    <a class="Merek" href="index.html">
+      <img class="Logo" src="img/logo.jpg" alt="">
+      MakanIn
+    </a>
+    <p class="LabelPeran">Pembeli</p>
+  </header>
+
+  <main>
+    <h1>Riwayat Pesanan</h1>
+    <p class="Deskripsi">Makan enak yang pernah menemani harimu.</p>
+
+    <!-- Filter memakai radio button + CSS :has(), tanpa JavaScript -->
+    <fieldset class="Filter">
+      <legend class="SembunyiVisual">Filter status pesanan</legend>
+      <label class="FilterPilihan"><input class="SembunyiVisual" type="radio" name="filter" id="FilterSemua" checked>Semua</label>
+      <label class="FilterPilihan"><input class="SembunyiVisual" type="radio" name="filter" id="FilterSelesai">Selesai</label>
+      <label class="FilterPilihan"><input class="SembunyiVisual" type="radio" name="filter" id="FilterDibatalkan">Dibatalkan</label>
+    </fieldset>
+
+    <section data-status="selesai">
+      <h2 class="Tanggal"><time datetime="2026-10-27">Hari ini, 27 Oktober 2026</time></h2>
+      <article class="Kartu KartuPesanan">
+        <header class="PesananAtas">
+          <p>#MK1027-017</p>
+          <span class="LabelStatus">Selesai</span>
+        </header>
+        <div class="PesananIsi">
+          <img src="img/geprek.jpg" alt="Ayam Geprek Bu Sari">
+          <div>
+            <h3>Ayam Geprek Bu Sari</h3>
+            <p>2 Nasi Ayam Geprek, 1 Es Teh Manis</p>
+            <p class="Harga">Rp42.000</p>
+          </div>
+        </div>
+        <p class="WaktuAmbil">Diambil <time datetime="12:19">12.19</time></p>
+        <a class="TombolGaris" href="index.html"><span class="Ikon IkonUlang" aria-hidden="true"></span>Pesan Lagi</a>
+      </article>
+    </section>
+
+    <section data-status="selesai">
+      <h2 class="Tanggal"><time datetime="2026-10-26">Senin, 26 Oktober 2026</time></h2>
+      <article class="Kartu KartuPesanan">
+        <header class="PesananAtas">
+          <p>#MK1026-028</p>
+          <span class="LabelStatus">Selesai</span>
+        </header>
+        <div class="PesananIsi">
+          <img src="img/mie-kecil.jpg" alt="Mie Ayam Pak Dedi">
+          <div>
+            <h3>Mie Ayam Pak Dedi</h3>
+            <p>1 Mie Ayam Bakso</p>
+            <p class="Harga">Rp19.000</p>
+          </div>
+        </div>
+        <p class="WaktuAmbil">Diambil <time datetime="12:30">12.30</time></p>
+        <a class="TombolGaris" href="index.html"><span class="Ikon IkonUlang" aria-hidden="true"></span>Pesan Lagi</a>
+      </article>
+    </section>
+
+    <section data-status="dibatalkan">
+      <h2 class="Tanggal"><time datetime="2026-10-23">Jumat, 23 Oktober 2026</time></h2>
+      <article class="Kartu KartuPesanan">
+        <header class="PesananAtas">
+          <p>#MK1023-009</p>
+          <span class="LabelStatus LabelBatal">Dibatalkan</span>
+        </header>
+        <div class="PesananIsi">
+          <img src="img/kopi.jpg" alt="Kopi Sudut Kampus">
+          <div>
+            <h3>Kopi Sudut Kampus</h3>
+            <p>1 Kopi Susu Gula Aren</p>
+            <p class="Harga">Rp16.000</p>
+          </div>
+        </div>
+        <p class="AlasanBatal">Pembayaran kedaluwarsa</p>
+        <a class="TombolGaris" href="index.html"><span class="Ikon IkonUlang" aria-hidden="true"></span>Pesan Lagi</a>
+      </article>
+    </section>
+  </main>
+
+  <nav class="MenuBawah" aria-label="Menu utama">
+    <ul>
+      <li><a href="index.html"><span class="Ikon IkonRumah" aria-hidden="true"></span>Beranda</a></li>
+      <li><a><span class="Ikon IkonStruk" aria-hidden="true"></span>Pesanan</a></li>
+      <li><a href="riwayat.html" aria-current="page"><span class="Ikon IkonJam" aria-hidden="true"></span>Riwayat</a></li>
+      <li><a href="akun.html"><span class="Ikon IkonUser" aria-hidden="true"></span>Akun</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
