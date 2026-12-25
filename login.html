@@ -3,86 +3,52 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Beranda | MakanIn</title>
+  <title>Masuk | MakanIn</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header class="KepalaHalaman">
-    <a class="Merek" href="index.html">
-      <img class="Logo" src="img/logo.jpg" alt="">
-      MakanIn
-    </a>
-    <p class="LabelPeran">Pembeli</p>
+<body class="HalamanLogin">
+  <header class="BannerLogin">
+    <img src="img/banner.jpg" alt="Pesan dulu. Kuliah tetap lancar.">
   </header>
 
   <main>
-    <h1>Mau makan apa?</h1>
-    <p class="Deskripsi">Pilih stan favoritmu di Kantin Blok M.</p>
+    <p class="Sapaan">Selamat datang di</p>
+    <h1>Kantin Blok M UNJ</h1>
+    <p class="Deskripsi">Makan enak tanpa antre panjang. Masuk dan pilih peranmu untuk mulai.</p>
 
-    <section aria-label="Daftar stan kantin">
-      <article class="Kartu KartuStan">
-        <figure>
-          <img src="img/geprek.jpg" alt="Ayam geprek Bu Sari">
-        </figure>
-        <div class="StanIsi">
-          <div class="BarisJudul">
-            <h2>Ayam Geprek Bu Sari</h2>
-            <p class="Rating"><span aria-hidden="true">★</span> 4,8</p>
-          </div>
-          <p class="StanInfo">Ayam &amp; nasi • Mulai Rp18.000</p>
-          <div class="BarisJudul StanLokasi">
-            <p><span class="Ikon IkonPin" aria-hidden="true"></span>Stan B-07 • Siap 15–20 menit</p>
-            <a class="TombolPanah" href="#" aria-label="Lihat stan Ayam Geprek Bu Sari">↗</a>
-          </div>
+    <form action="index.html">
+      <div class="GrupIsian">
+        <label for="Username">Email atau Username</label>
+        <div class="KotakIsian">
+          <input id="Username" name="username" type="text" placeholder="Masukkan email atau username" autocomplete="username" required>
+          <span class="Ikon IkonUser" aria-hidden="true"></span>
         </div>
-      </article>
+      </div>
 
-      <article class="Kartu KartuStan">
-        <figure>
-          <img src="img/mie.jpg" alt="Semangkuk mie ayam bakso. Label: Buka, pre-order tersedia">
-        </figure>
-        <div class="StanIsi">
-          <div class="BarisJudul">
-            <h2>Mie Ayam Pak Dedi</h2>
-            <p class="Rating"><span aria-hidden="true">★</span> 4,7</p>
-          </div>
-          <p class="StanInfo">Mie &amp; bakso • Mulai Rp15.000</p>
-          <div class="BarisJudul StanLokasi">
-            <p><span class="Ikon IkonPin" aria-hidden="true"></span>Stan B-03 • Siap 15–20 menit</p>
-            <a class="TombolPanah" href="#" aria-label="Lihat stan Mie Ayam Pak Dedi">↗</a>
-          </div>
+      <div class="GrupIsian">
+        <label for="Password">Kata Sandi</label>
+        <div class="KotakIsian">
+          <input id="Password" name="password" type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" required>
+          <span class="Ikon IkonMata" aria-hidden="true"></span>
         </div>
-      </article>
+      </div>
 
-      <article class="Kartu KartuStan">
-        <figure>
-          <img src="img/kopi.jpg" alt="Segelas es kopi susu. Label: Tutup, buka besok">
-        </figure>
-        <div class="StanIsi">
-          <div class="BarisJudul">
-            <h2>Kopi Sudut Kampus</h2>
-            <p class="Rating"><span aria-hidden="true">★</span> 4,9</p>
-          </div>
-          <p class="StanInfo">Kopi &amp; minuman • Mulai Rp12.000</p>
-          <div class="BarisJudul StanLokasi">
-            <p><span class="Ikon IkonPin" aria-hidden="true"></span>Stan B-10 • 09.00–15.00</p>
-            <a class="TombolPanah" href="#" aria-label="Lihat stan Kopi Sudut Kampus">↗</a>
-          </div>
-        </div>
-      </article>
-    </section>
+      <div class="BarisOpsi">
+        <label class="IngatSaya"><input type="checkbox" name="ingat"> Ingat saya</label>
+        <a class="Tautan">Lupa kata sandi?</a>
+      </div>
+
+      <button class="Tombol TombolOren" type="submit"><span class="Ikon IkonTas" aria-hidden="true"></span>Masuk sebagai PEMBELI</button>
+      <button class="Tombol TombolIjo" type="button"><span class="Ikon IkonToko" aria-hidden="true"></span>Masuk sebagai PENJUAL</button>
+    </form>
+
+    <footer class="CatatanBawah">
+      <p>Belum punya akun? Hubungi admin kantin.</p>
+      <p class="CatatanKecil"><span class="Ikon IkonPerisai" aria-hidden="true"></span>Khusus warga Universitas Negeri Jakarta</p>
+    </footer>
   </main>
-
-  <nav class="MenuBawah" aria-label="Menu utama">
-    <ul>
-      <li><a href="index.html" aria-current="page"><span class="Ikon IkonRumah" aria-hidden="true"></span>Beranda</a></li>
-      <li><a href="#"><span class="Ikon IkonStruk" aria-hidden="true"></span>Pesanan</a></li>
-      <li><a href="riwayat.html"><span class="Ikon IkonJam" aria-hidden="true"></span>Riwayat</a></li>
-      <li><a href="akun.html"><span class="Ikon IkonUser" aria-hidden="true"></span>Akun</a></li>
-    </ul>
-  </nav>
 </body>
 </html>
