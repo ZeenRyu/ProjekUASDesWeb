@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pesanan | MakanIn</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
   <header class="KepalaHalaman">
@@ -17,17 +17,18 @@
   </header>
 
   <main>
+    <!-- 1. KERANJANG -->
     <section class="Layar" id="keranjang">
       <h1>Keranjang &amp; Jam Ambil</h1>
       <p class="TeksAbu">Ayam Geprek Bu Sari · Stan B-07</p>
 
       <div class="Kartu Isi">
         <div class="Menu">
-          <img src="img/menu1.jpg" alt="Ayam Geprek Original">
+          <img src="img/geprek.jpg" alt="Ayam Geprek Original">
           <div><h3>Ayam Geprek Original</h3><p>1 × Rp17.000</p></div>
         </div>
         <div class="Menu">
-          <img src="img/menu3.jpg" alt="Es Teh Manis">
+          <img src="img/esteh.jpg" alt="Es Teh Manis">
           <div><h3>Es Teh Manis</h3><p>1 × Rp4.000</p></div>
         </div>
       </div>
@@ -46,6 +47,8 @@
         <button class="Aksi" type="submit">Lanjut ke Pembayaran</button>
       </form>
     </section>
+
+    <!-- 2. PEMBAYARAN -->
     <section class="Layar" id="pembayaran">
       <h2>Pembayaran</h2>
       <div class="Kartu Isi">
@@ -61,6 +64,7 @@
       <a class="Aksi" href="pesanan.html#status">Saya sudah bayar (simulasi)</a>
     </section>
 
+    <!-- 3. STATUS -->
     <section class="Layar" id="status">
       <h2>Status Pesanan</h2>
       <div class="Antrean">
@@ -76,6 +80,7 @@
       <a class="Aksi" href="pesanan.html#ambil">Simulasikan pesanan siap</a>
     </section>
 
+    <!-- 4. AMBIL PESANAN -->
     <section class="Layar" id="ambil">
       <h2>Ambil Pesanan</h2>
       <div class="Kartu Isi Tengah">
@@ -86,6 +91,7 @@
       </div>
     </section>
 
+    <!-- 5. RIWAYAT -->
     <section class="Layar" id="riwayat">
       <h2>Riwayat Pesanan</h2>
       <div class="Kartu Isi">
@@ -104,7 +110,7 @@
     <ul>
       <li><a href="beranda.html"><span class="Ikon IkonRumah" aria-hidden="true"></span>Beranda</a></li>
       <li><a href="pesanan.html" aria-current="page"><span class="Ikon IkonStruk" aria-hidden="true"></span>Pesanan</a></li>
-      <li><a href="#"><span class="Ikon IkonJam" aria-hidden="true"></span>Riwayat</a></li>
+      <li><a href="pesanan.html#riwayat"><span class="Ikon IkonJam" aria-hidden="true"></span>Riwayat</a></li>
       <li><a href="akun.html"><span class="Ikon IkonUser" aria-hidden="true"></span>Akun</a></li>
     </ul>
   </nav>
