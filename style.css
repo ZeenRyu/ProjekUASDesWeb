@@ -1,19 +1,3 @@
-/* =====================================================
-   MakanIn - Kantin Blok M UNJ
-   Daftar isi:
-   1. Warna & pengaturan dasar
-   2. Tampilan umum (judul, teks, kartu)
-   3. Komponen (tombol, label, tautan)
-   4. Bagian halaman (kepala & menu bawah)
-   5. Halaman login
-   6. Halaman beranda
-   7. Halaman riwayat
-   8. Halaman akun & pengaturan
-   9. Ikon
-   ===================================================== */
-
-
-/* ---------- 1. Warna & pengaturan dasar ---------- */
 
 :root {
   --Oren: #e86a24;
@@ -22,7 +6,7 @@
   --Ijo: #087f68;
   --IjoMuda: #e4f4ef;
   --Merah: #c9372c;
-  --MerahMuda: #fdecea;
+  --Pink: #fdecea;
   --Teks: #17222d;
   --TeksAbu: #66717d;
   --Garis: #e6e9ec;
@@ -42,7 +26,7 @@ html {
   background: #000;
 }
 
-/* body dibuat selebar layar HP (maksimal 390px) dan di tengah */
+/* body biar selebar layar HP (maksimal 390px) */
 body {
   max-width: 390px;
   min-height: 100vh;
@@ -81,7 +65,6 @@ main {
 }
 
 
-/* ---------- 2. Tampilan umum ---------- */
 
 h1 {
   margin-bottom: 8px;
@@ -139,7 +122,7 @@ h3 {
 }
 
 
-/* ---------- 3. Komponen ---------- */
+
 
 .Tautan {
   color: var(--Oren);
@@ -203,12 +186,12 @@ h3 {
 }
 
 .LabelBatal {
-  background: var(--MerahMuda);
+  background: var(--Pink);
   color: var(--Merah);
 }
 
 
-/* ---------- 4. Kepala halaman & menu bawah ---------- */
+/* heading dibawah */
 
 .KepalaHalaman {
   display: flex;
@@ -242,7 +225,7 @@ h3 {
   text-transform: uppercase;
 }
 
-/* Menu bawah menempel di dasar layar, terdiri dari 4 kolom sama lebar */
+/* Menu bawah biar diem pas digeser*/
 .MenuBawah {
   position: sticky;
   bottom: 0;
@@ -265,14 +248,13 @@ h3 {
   font-size: 11px;
 }
 
-/* Menu yang sedang dibuka diberi warna oranye */
 .MenuBawah a[aria-current="page"] {
   color: var(--Oren);
   font-weight: 700;
 }
 
 
-/* ---------- 5. Halaman login ---------- */
+/* login */
 
 .HalamanLogin {
   background: var(--Putih);
@@ -362,8 +344,7 @@ h3 {
   padding: 16px 15px;
 }
 
-.Rating,
-.TombolPanah {
+.Rating {
   color: var(--Oren);
   font-weight: 700;
 }
@@ -474,7 +455,7 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
 }
 
 
-/* ---------- 8. Halaman akun & pengaturan ---------- */
+/*  akun */
 
 .TautanKembali {
   display: inline-block;
@@ -482,7 +463,6 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
   font-size: 13px;
 }
 
-/* Bagian atas kartu: avatar + nama */
 .Profil {
   display: flex;
   align-items: center;
@@ -507,7 +487,6 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
   color: var(--OrenTua);
 }
 
-/* Email & nomor HP di halaman akun */
 .Kontak {
   padding: 14px 15px 0;
   font-size: 12px;
@@ -537,7 +516,6 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
   font-size: 13px;
 }
 
-/* Daftar menu: setiap baris dipisah garis tipis */
 .DaftarMenu li + li {
   border-top: 1px solid var(--Garis);
 }
@@ -558,7 +536,6 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
   font-size: 11px;
 }
 
-/* Kotak oranye muda tempat ikon menu */
 .KotakIkon {
   display: grid;
   place-items: center;
@@ -582,10 +559,7 @@ main:has(#FilterDibatalkan:checked) [data-status="selesai"] {
 }
 
 
-/* ---------- 9. Ikon ----------
-   Semua ikon memakai gambar SVG sebagai "cetakan" (mask),
-   sehingga warnanya mengikuti properti color pada elemen induk.
-   Cara pakai di HTML: <span class="Ikon IkonRumah"></span> */
+/*  Ikon */
 
 .Ikon {
   display: inline-block;
