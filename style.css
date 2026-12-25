@@ -46,13 +46,11 @@ ul {
   list-style: none;
 }
 
-/* Isi utama halaman mengisi ruang kosong di antara kepala dan menu bawah */
 main {
   flex: 1;
   padding: 26px 23px;
 }
 
-/* Disembunyikan dari tampilan, tetapi tetap terbaca oleh screen reader */
 .SembunyiVisual {
   position: absolute;
   width: 1px;
@@ -94,7 +92,6 @@ h3 {
   border-radius: 17px;
 }
 
-/* Baris dengan teks di kiri dan elemen lain di kanan */
 .BarisJudul {
   display: flex;
   justify-content: space-between;
@@ -127,7 +124,6 @@ h3 {
   font-weight: 600;
 }
 
-/* Tombol besar berwarna (dipakai di halaman login) */
 .Tombol {
   display: flex;
   justify-content: center;
@@ -151,7 +147,6 @@ h3 {
   background: var(--Ijo);
 }
 
-/* Tombol putih dengan garis tepi (Pesan Lagi, Edit Profil, Keluar) */
 .TombolGaris {
   display: flex;
   justify-content: center;
@@ -172,7 +167,6 @@ h3 {
   color: var(--Merah);
 }
 
-/* Label kecil berwarna, misalnya "Selesai" */
 .LabelStatus {
   padding: 3px 9px;
   background: var(--IjoMuda);
@@ -186,9 +180,6 @@ h3 {
   background: var(--Pink);
   color: var(--Merah);
 }
-
-
-/* heading dibawah */
 
 .KepalaHalaman {
   display: flex;
@@ -222,7 +213,6 @@ h3 {
   text-transform: uppercase;
 }
 
-/* Menu bawah biar diem pas digeser*/
 .MenuBawah {
   position: sticky;
   bottom: 0;
@@ -250,8 +240,6 @@ h3 {
   font-weight: 700;
 }
 
-
-/* login */
 
 .HalamanLogin {
   background: var(--Putih);
@@ -322,8 +310,6 @@ h3 {
   accent-color: var(--Oren);
 }
 
-
-/* ---------- 6. Halaman beranda ---------- */
 
 .KartuStan {
   margin-bottom: 20px;
@@ -562,9 +548,6 @@ textarea {
   font-size: 22px;
   line-height: 1;
 }
-
-
-/*  Ikon */
 
 .Ikon {
   display: inline-block;
