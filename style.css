@@ -14,19 +14,16 @@
   --Putih: #ffffff;
 }
 
-/* Hapus jarak bawaan browser supaya ukuran lebih mudah diatur */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-/* Latar hitam di luar "layar HP" */
 html {
   background: #000;
 }
 
-/* body biar selebar layar HP (maksimal 390px) */
 body {
   max-width: 390px;
   min-height: 100vh;
