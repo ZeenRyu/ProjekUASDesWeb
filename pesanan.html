@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesanan | MakanIn</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pesanan.css">
+</head>
+<body>
+  <header class="KepalaHalaman">
+    <a class="Merek" href="beranda.html">
+      <img class="Logo" src="img/logo.jpg" alt="">
+      MakanIn
+    </a>
+    <p class="LabelPeran">Pembeli</p>
+  </header>
+
+  <main>
+    <!-- 1. KERANJANG -->
+    <section class="Layar" id="keranjang">
+      <h1>Keranjang &amp; Jam Ambil</h1>
+      <p class="TeksAbu">Ayam Geprek Bu Sari · Stan B-07</p>
+
+      <div class="Kartu Isi">
+        <div class="Menu">
+          <img src="img/menu1.jpg" alt="Ayam Geprek Original">
+          <div><h3>Ayam Geprek Original</h3><p>1 × Rp17.000</p></div>
+        </div>
+        <div class="Menu">
+          <img src="img/menu3.jpg" alt="Es Teh Manis">
+          <div><h3>Es Teh Manis</h3><p>1 × Rp4.000</p></div>
+        </div>
+      </div>
+
+      <form action="pesanan.html#pembayaran">
+        <h2>Mau ambil jam berapa?</h2>
+        <div class="Jadwal">
+          <label><input type="radio" name="jam" disabled> 12.00–12.15 (penuh)</label>
+          <label><input type="radio" name="jam" checked> 12.15–12.30</label>
+          <label><input type="radio" name="jam"> 12.30–12.45</label>
+          <label><input type="radio" name="jam"> 12.45–13.00</label>
+        </div>
+        <label for="catatan">Catatan untuk penjual (opsional)</label>
+        <textarea id="catatan" rows="3" placeholder="Sambal dipisah, ya."></textarea>
+        <p class="BarisJudul"><span>Subtotal · 2 item</span><strong>Rp21.000</strong></p>
+        <button class="Aksi" type="submit">Lanjut ke Pembayaran</button>
+      </form>
+    </section>
+
+    <!-- 2. PEMBAYARAN -->
+    <section class="Layar" id="pembayaran">
+      <h2>Pembayaran</h2>
+      <div class="Kartu Isi">
+        <p class="BarisJudul">Subtotal <b>Rp21.000</b></p>
+        <p class="BarisJudul">Biaya layanan <b>Rp1.000</b></p>
+        <p class="BarisJudul">Total pembayaran <strong>Rp22.000</strong></p>
+      </div>
+      <div class="Kartu Isi Tengah">
+        <h3>QRIS</h3>
+        <img class="QR" src="img/qr.png" alt="Contoh kode QR">
+        <p class="TeksAbu">Selesaikan dalam 04:59</p>
+      </div>
+      <a class="Aksi" href="pesanan.html#status">Saya sudah bayar (simulasi)</a>
+    </section>
+
+    <!-- 3. STATUS -->
+    <section class="Layar" id="status">
+      <h2>Status Pesanan</h2>
+      <div class="Antrean">
+        <p>Nomor antrean</p>
+        <strong>A-024</strong>
+        <p>Sedang dimasak · siap pukul 12.15</p>
+      </div>
+      <ul class="Kartu Isi">
+        <li><b>✓ Diterima</b> · 10.25</li>
+        <li><b>● Diproses</b> · 12.05</li>
+        <li class="TeksAbu">○ Siap diambil</li>
+      </ul>
+      <a class="Aksi" href="pesanan.html#ambil">Simulasikan pesanan siap</a>
+    </section>
+
+    <!-- 4. AMBIL PESANAN -->
+    <section class="Layar" id="ambil">
+      <h2>Ambil Pesanan</h2>
+      <div class="Kartu Isi Tengah">
+        <p>Pesanan siap diambil!</p>
+        <img class="QR" src="img/qr.png" alt="Contoh QR verifikasi">
+        <p class="TeksAbu">Kode verifikasi</p>
+        <strong>482 619</strong>
+      </div>
+    </section>
+
+    <!-- 5. RIWAYAT -->
+    <section class="Layar" id="riwayat">
+      <h2>Riwayat Pesanan</h2>
+      <div class="Kartu Isi">
+        <p class="BarisJudul"><b>Ayam Geprek Bu Sari</b> <span>Rp22.000</span></p>
+        <p class="TeksAbu">25 Okt 2026 · Selesai</p>
+      </div>
+      <div class="Kartu Isi">
+        <p class="BarisJudul"><b>Mie Ayam Pak Dedi</b> <span>Rp19.000</span></p>
+        <p class="TeksAbu">23 Okt 2026 · Selesai</p>
+      </div>
+      <a class="Aksi" href="beranda.html">Pesan Lagi</a>
+    </section>
+  </main>
+
+  <nav class="MenuBawah" aria-label="Menu utama">
+    <ul>
+      <li><a href="beranda.html"><span class="Ikon IkonRumah" aria-hidden="true"></span>Beranda</a></li>
+      <li><a href="pesanan.html" aria-current="page"><span class="Ikon IkonStruk" aria-hidden="true"></span>Pesanan</a></li>
+      <li><a href="pesanan.html#riwayat"><span class="Ikon IkonJam" aria-hidden="true"></span>Riwayat</a></li>
+      <li><a href="akun.html"><span class="Ikon IkonUser" aria-hidden="true"></span>Akun</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
